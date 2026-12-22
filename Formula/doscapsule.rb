@@ -17,11 +17,11 @@ class Doscapsule < Formula
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/bytecapsule/doscapsule/releases/download/20261222-1/doscapsule-macos-arm64-20261222-1.zip"
-    sha256 "de1a26244da39ef54b5de2741182971a5c57eb0d66705a86ad30237a9e546353"
+    url "https://github.com/bytecapsule/doscapsule/releases/download/20261222-2/doscapsule-macos-arm64-20261222-2.zip"
+    sha256 "df49b675a0b7e91d93d558396b90603dd16d669c134a5f9b38b673820c936be8"
   else
-    url "https://github.com/bytecapsule/doscapsule/releases/download/20261222-1/doscapsule-macos-x64-20261222-1.zip"
-    sha256 "d26503f6d84a72584eaf04e275deeaa327a16d4be100f2ab50adddf182832133"
+    url "https://github.com/bytecapsule/doscapsule/releases/download/20261222-2/doscapsule-macos-x64-20261222-2.zip"
+    sha256 "38c5914c1b32c79c01026c1ced6523d7a497bfe9a1c602a4844820b62e856d84"
   end
 
   # Hard dependency: brew installs DOSBox Staging automatically if absent.

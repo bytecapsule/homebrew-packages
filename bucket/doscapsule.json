@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "20261222-1",
+    "version": "20261222-2",
     "description": "DOS Capsule - pure-local DOS game launcher (SolidJS UI embedded in a Go binary)",
     "homepage": "https://github.com/bytecapsule/doscapsule",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bytecapsule/doscapsule/releases/download/20261222-1/doscapsule-windows-x64-20261222-1.zip",
-            "hash": "e66c0e052dde6c0efc365bb59c7e2cd522882614a92473166932c48f8f93d6d7"
+            "url": "https://github.com/bytecapsule/doscapsule/releases/download/20261222-2/doscapsule-windows-x64-20261222-2.zip",
+            "hash": "f6acc8543087e8827318162cc53aa4e81ac92599afadefc4444d0bce89bfee1b"
         }
     },
     "bin": "doscapsule.exe",
